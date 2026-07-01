@@ -1,0 +1,17 @@
+{
+  "name": "hong-medical-tools",
+  "owner": {
+    "name": "Sung Noh Hong"
+  },
+  "metadata": {
+    "description": "Personal medical-presentation tooling by Sung Noh Hong.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "medical-lecture-script",
+      "source": "./plugins/medical-lecture-script",
+      "description": "English conference-lecture script generator/proofreader/translator for non-native medical presenters."
+    }
+  ]
+}

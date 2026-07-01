@@ -1,0 +1,10 @@
+{
+  "name": "medical-lecture-script",
+  "version": "0.1.0",
+  "description": "Generate, proofread, and translate English conference-lecture scripts for non-native (Korean) medical presenters. Three modes: PPTX to full Word script, English draft proofreading (strikethrough/bold/clean version), and Korean dictation to concise, pronounceable English. Verifies studies and statistics against English literature and adds pronunciation guides.",
+  "author": {
+    "name": "Sung Noh Hong"
+  },
+  "license": "MIT",
+  "keywords": ["medical", "presentation", "lecture", "script", "proofreading", "translation", "IBD", "gastroenterology", "korean"]
+}
